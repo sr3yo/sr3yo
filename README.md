@@ -1,54 +1,46 @@
-```
-*#******!***!!!!!!!!!!=!===!!!!!!====!!!!!!
-***!!!!!!!====;;;;:::::::::::::::;;;;======!
-!*!!!!!==;=;;::::~~~~~--------~~~~::::;;;===
-!!=====;;;:::~~~----,,,,,,,,,,,,----~:::;;;=
-====;;;:::~~~--,,,................,,--~~:::;
-==;;;:::~~--,,.....................,,---~:::
-;;;:::~~--,,.........................,,--~~:
-;:::~~~--,,........        ..........,,--~~~
-:::~~---,........           ..........,---~~
-:~~~~--,,......             ........,,----~~
-:~~~---,.......           ;;:,-,,,,,--------
-~~~~--,,,.....,:        ***!==::~~~~-~~~~---
-~~~----,,,,..,~;=!*##$$$$$##*!=;;:::~~~~--,
-~~~~---------~;;=*##$$@@@$$#**!==;:::~~--,
-~~~------~~~~:;=!**#$$$$$$##*!!==;;::~-,.
-------~~~~~::;;=!!**######***!!==;::~,.
-,------~~~~::;;==!!!!**!!!!*!!=;:~~,.
- .,,,----~~:::;;====!!!!!!==;;:~-.
-   ...,,,--~~~::::;;;;;;:::~-,.
-       .....,,,-------,,...
-```
-
-```console
-sreyo@github:~$ whoami
-Third-year Computer Science student at McMaster University
-
-sreyo@github:~$ cat now.txt
-work      Software Engineer Co-op @ RBC Global Asset Management
-research  Undergraduate AI Researcher @ McMaster
-team      McMaster RoboSub, software
-focus     AI systems
-```
-
-### `~/projects`
-
-| Project | What it does | Built with |
-|:--|:--|:--|
-| **Ceres** | Detects mispriced options | Python, FastAPI, LangGraph, Claude |
-| **Viscel** | Groups desktop apps into workspaces | Electron |
-| **LLM Eval IDE** | Evaluates LLM outputs on the web | Gemini API |
-
-### `~/stack`
-
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-000000?style=for-the-badge&logo=angular&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-000000?style=for-the-badge&logo=snowflake&logoColor=white)
-
-### `~/contact`
-
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sawsib560@gmail.com)
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" fill="#fff" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="900" height="460" rx="14" fill="#000"/>
+<text xml:space="preserve" x="35" y="101" font-size="11.5" fill="#fff" textLength="213.9" lengthAdjust="spacingAndGlyphs">             $$$$$$$$$$$$$$$$$$</text>
+<text xml:space="preserve" x="35" y="115" font-size="11.5" fill="#fff" textLength="241.5" lengthAdjust="spacingAndGlyphs">          $$$$$$###################</text>
+<text xml:space="preserve" x="35" y="129" font-size="11.5" fill="#fff" textLength="255.3" lengthAdjust="spacingAndGlyphs">       ########************!*!!*****#</text>
+<text xml:space="preserve" x="35" y="143" font-size="11.5" fill="#fff" textLength="269.1" lengthAdjust="spacingAndGlyphs">     ######****!*!!*!!!==!!!!!!!=*!!***</text>
+<text xml:space="preserve" x="35" y="157" font-size="11.5" fill="#fff" textLength="276.0" lengthAdjust="spacingAndGlyphs">   ******!!!!*!!!====;;;;;;;;;=====!!!!!</text>
+<text xml:space="preserve" x="35" y="171" font-size="11.5" fill="#fff" textLength="282.9" lengthAdjust="spacingAndGlyphs">  *****!!!!!!===;;;::::~~~~~~::::;;;;====</text>
+<text xml:space="preserve" x="35" y="185" font-size="11.5" fill="#fff" textLength="289.8" lengthAdjust="spacingAndGlyphs"> !!!!!!!!===;;;::~~~-----,,,----~~:::;;===</text>
+<text xml:space="preserve" x="35" y="199" font-size="11.5" fill="#fff" textLength="289.8" lengthAdjust="spacingAndGlyphs">=!!!!!====;;::~~--,,,...........,,-~~:::;;</text>
+<text xml:space="preserve" x="35" y="213" font-size="11.5" fill="#fff" textLength="289.8" lengthAdjust="spacingAndGlyphs">==!====;;;::~~-,,.................,--~~::;</text>
+<text xml:space="preserve" x="35" y="227" font-size="11.5" fill="#fff" textLength="289.8" lengthAdjust="spacingAndGlyphs">=====;;;::~~-,.....................,,-~~::</text>
+<text xml:space="preserve" x="35" y="241" font-size="11.5" fill="#fff" textLength="289.8" lengthAdjust="spacingAndGlyphs">;;;;;;::~~--,.......        .......,,--~~~</text>
+<text xml:space="preserve" x="35" y="255" font-size="11.5" fill="#fff" textLength="289.8" lengthAdjust="spacingAndGlyphs">;;;;:::~~--,,.....         -.......,,--~~~</text>
+<text xml:space="preserve" x="35" y="269" font-size="11.5" fill="#fff" textLength="282.9" lengthAdjust="spacingAndGlyphs">::::::~~~--,.....         ==;,,,,,-------</text>
+<text xml:space="preserve" x="35" y="283" font-size="11.5" fill="#fff" textLength="282.9" lengthAdjust="spacingAndGlyphs">~::::~~~---,,....~;!  *####*!::~~~~~~~--,</text>
+<text xml:space="preserve" x="35" y="297" font-size="11.5" fill="#fff" textLength="276.0" lengthAdjust="spacingAndGlyphs"> ~~~~~~~----,,,-~;=!#$$@@$$#*!=;:::~~--.</text>
+<text xml:space="preserve" x="35" y="311" font-size="11.5" fill="#fff" textLength="262.2" lengthAdjust="spacingAndGlyphs">  --~~~~-----~~~:;!*##$$$$#**!==;::~~,</text>
+<text xml:space="preserve" x="35" y="325" font-size="11.5" fill="#fff" textLength="255.3" lengthAdjust="spacingAndGlyphs">   ,------~~~~::;==!***###**!!=;;:~,.</text>
+<text xml:space="preserve" x="35" y="339" font-size="11.5" fill="#fff" textLength="241.5" lengthAdjust="spacingAndGlyphs">    .,,,---~~~::;;=!!!!!!!*!!=;:~,.</text>
+<text xml:space="preserve" x="35" y="353" font-size="11.5" fill="#fff" textLength="220.8" lengthAdjust="spacingAndGlyphs">       .,,,--~~~::;;======;::~,.</text>
+<text xml:space="preserve" x="35" y="367" font-size="11.5" fill="#fff" textLength="193.2" lengthAdjust="spacingAndGlyphs">          ....,,--~~~~~~-,..</text>
+<text xml:space="preserve" x="390" y="62" font-size="30" fill="#fff" font-weight="bold">Sreyo Biswas</text>
+<text xml:space="preserve" x="390" y="88" font-size="14" fill="#aaa" >Computer Science @ McMaster University</text>
+<text xml:space="preserve" x="390" y="128" font-size="12" fill="#888" letter-spacing="3">NOW</text>
+<line x1="490" y1="124" x2="865" y2="124" stroke="#333"/>
+<text xml:space="preserve" x="390" y="154" font-size="13" fill="#fff" font-weight="bold">work</text>
+<text xml:space="preserve" x="515" y="154" font-size="13" fill="#ccc" >SWE Co-op, RBC Global Asset Mgmt</text>
+<text xml:space="preserve" x="390" y="176" font-size="13" fill="#fff" font-weight="bold">research</text>
+<text xml:space="preserve" x="515" y="176" font-size="13" fill="#ccc" >AI Researcher, McMaster</text>
+<text xml:space="preserve" x="390" y="198" font-size="13" fill="#fff" font-weight="bold">team</text>
+<text xml:space="preserve" x="515" y="198" font-size="13" fill="#ccc" >McMaster RoboSub, software</text>
+<text xml:space="preserve" x="390" y="238" font-size="12" fill="#888" letter-spacing="3">PROJECTS</text>
+<line x1="490" y1="234" x2="865" y2="234" stroke="#333"/>
+<text xml:space="preserve" x="390" y="264" font-size="13" fill="#fff" font-weight="bold">Ceres</text>
+<text xml:space="preserve" x="515" y="264" font-size="13" fill="#ccc" >options mispricing detection</text>
+<text xml:space="preserve" x="390" y="286" font-size="13" fill="#fff" font-weight="bold">Viscel</text>
+<text xml:space="preserve" x="515" y="286" font-size="13" fill="#ccc" >app workspaces for desktop</text>
+<text xml:space="preserve" x="390" y="308" font-size="13" fill="#fff" font-weight="bold">LLM Eval IDE</text>
+<text xml:space="preserve" x="515" y="308" font-size="13" fill="#ccc" >web-based LLM evaluation</text>
+<text xml:space="preserve" x="390" y="348" font-size="12" fill="#888" letter-spacing="3">STACK</text>
+<line x1="490" y1="344" x2="865" y2="344" stroke="#333"/>
+<text xml:space="preserve" x="390" y="374" font-size="13" fill="#ccc" >Python · TypeScript · FastAPI · Next.js</text>
+<text xml:space="preserve" x="390" y="396" font-size="13" fill="#ccc" >Angular · Snowflake · Electron</text>
+<text xml:space="preserve" x="390" y="434" font-size="13" fill="#fff" >sawsib560@gmail.com</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowMjA3YWFlMi1hZmRkLTQzYTMtOTRhZS1hNGJlY2M3ZTBjOTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEg1mLGEXoYa2Qr+zKlaaVkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5YTUxYTUxZi02YWJiLTQ0OTYtYjY2ZS05YTI0MDM2YWZmMTBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoU8JiufXcFhPbXXDYSXMCGgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZu5AQjFMom82c00Q+LAhE+NqzEJQpmh5pqdq9zkYCKekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPJlssknXT1G4urbLjuW9UMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMRae6/1UAPOvFezuQ6r61PjdZ6AZg/k79VZnBU0h75sZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRctZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjAyMDdhYWUyLWFmZGQtNDNhMy05NGFlLWE0YmVjYzdlMGM5OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlmNTBiNTlkLTllZDAtNGYxNy1iNDQ0LWY0YTQwYTQ4ZDBkOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBm7kBCMUyibzZzTRD4sCET42rMQlCmaHmmp2r3ORgIp6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggTet6TyBBbgg8liMWMfsiZ7CTKBh7VZkwIgu3eHmAq72iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggHkM9vngQZipvRhSN4PFzAIs04mo5023z03j4Xo8llTN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBsArT/ipCdl7+ojBW1iHmj9HbZBTQ6PSJOr3emVePUSD5remRr0hQOX4/pLqa/W5n8YFmh/dV7z3CEhUIcYlfg=</c2pa:manifest></metadata></svg>
