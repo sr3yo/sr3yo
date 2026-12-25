@@ -1,26 +1,54 @@
-# Hi, I'm Sreyo
+```
+*#******!***!!!!!!!!!!=!===!!!!!!====!!!!!!
+***!!!!!!!====;;;;:::::::::::::::;;;;======!
+!*!!!!!==;=;;::::~~~~~--------~~~~::::;;;===
+!!=====;;;:::~~~----,,,,,,,,,,,,----~:::;;;=
+====;;;:::~~~--,,,................,,--~~:::;
+==;;;:::~~--,,.....................,,---~:::
+;;;:::~~--,,.........................,,--~~:
+;:::~~~--,,........        ..........,,--~~~
+:::~~---,........           ..........,---~~
+:~~~~--,,......             ........,,----~~
+:~~~---,.......           ;;:,-,,,,,--------
+~~~~--,,,.....,:        ***!==::~~~~-~~~~---
+~~~----,,,,..,~;=!*##$$$$$##*!=;;:::~~~~--,
+~~~~---------~;;=*##$$@@@$$#**!==;:::~~--,
+~~~------~~~~:;=!**#$$$$$$##*!!==;;::~-,.
+------~~~~~::;;=!!**######***!!==;::~,.
+,------~~~~::;;==!!!!**!!!!*!!=;:~~,.
+ .,,,----~~:::;;====!!!!!!==;;:~-.
+   ...,,,--~~~::::;;;;;;:::~-,.
+       .....,,,-------,,...
+```
 
-Third-year Computer Science student at McMaster University, interested in AI systems.
+```console
+sreyo@github:~$ whoami
+Third-year Computer Science student at McMaster University
 
-- Software Engineer Co-op at RBC Global Asset Management
-- Undergraduate AI Researcher at McMaster
-- Software team on McMaster RoboSub
+sreyo@github:~$ cat now.txt
+work      Software Engineer Co-op @ RBC Global Asset Management
+research  Undergraduate AI Researcher @ McMaster
+team      McMaster RoboSub, software
+focus     AI systems
+```
 
-## Projects
+### `~/projects`
 
-- **Ceres**: detects mispriced options using Python, FastAPI, LangGraph and Claude
-- **Viscel**: desktop app that groups your apps into workspaces, built with Electron
-- **LLM Eval IDE**: web platform for evaluating LLM outputs with the Gemini API
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **Ceres** | Detects mispriced options | Python, FastAPI, LangGraph, Claude |
+| **Viscel** | Groups desktop apps into workspaces | Electron |
+| **LLM Eval IDE** | Evaluates LLM outputs on the web | Gemini API |
 
-## Tools
+### `~/stack`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-000000?style=for-the-badge&logo=angular&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-000000?style=for-the-badge&logo=snowflake&logoColor=white)
 
-## Contact
+### `~/contact`
 
-[Email](mailto:sawsib560@gmail.com)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sawsib560@gmail.com)
