@@ -1,6 +1,6 @@
 # Hi, I'm Sreyo
 
-Third-year Computer Science student at McMaster University, interested in AI systems and ML infrastructure.
+Third-year Computer Science student at McMaster University, interested in AI systems.
 
 - Software Engineer Co-op at RBC Global Asset Management
 - Undergraduate AI Researcher at McMaster
